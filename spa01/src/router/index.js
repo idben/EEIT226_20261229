@@ -3,6 +3,7 @@ import HomeView from '../views/HomeView.vue'
 import NewsView from '@/views/NewsView.vue'
 import ArticleView from '@/views/ArticleView.vue'
 import NotFoundView from '@/views/NotFoundView.vue'
+import EditView from '@/views/EditView.vue'
 
 
 const router = createRouter({
@@ -37,10 +38,15 @@ const router = createRouter({
       component: ArticleView,
     },
     {
+      path: '/edit',
+      name: 'edit',
+      component: EditView,
+    },
+    {
       path: '/:pathMatch(.*)*',
       name: 'notfound',
       component: NotFoundView,
-    },    
+    }, 
   ],
 })
 
