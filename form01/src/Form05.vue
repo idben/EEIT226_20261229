@@ -111,15 +111,29 @@ const isFormValid = computed(() => {
         !errors.confirmPassword
 })
 
+const isFormValid2 = computed(() => {
+    return form.name &&
+        form.email &&
+        form.password &&
+        form.confirmPassword &&
+        form.agree &&
+        !errors.name &&
+        !errors.email &&
+        !errors.password &&
+        !errors.confirmPassword
+})
+
 
 const handleSubmit = async () => {
     if (isSubmitted.value) return alert('已送出過表單')
 
     // 送出之前
-    validateName()
-    validateEmail()
-    validatePassword()
-    validateConfirmPassword()
+    // validateName()
+    // validateEmail()
+    // validatePassword()
+    // validateConfirmPassword()
+
+    if(!isFormValid2) return
 
     isSubmitting.value = true
     // 開關行為，要在開關中寫處理
