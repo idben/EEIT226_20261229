@@ -151,6 +151,24 @@ const handleSubmit = async () => {
     // 在這區中，就是欄證驗證通過，表單已經送出
 }
 
+const handleReset = () => {
+    Object.assign(form, {
+        name: '',
+        email: '',
+        password: '',
+        confirmPassword: '',
+        gender: '',
+        interests: [],
+        agree: false
+    })
+    Object.assign(errors, {
+        name: null,
+        email: null,
+        password: null,
+        confirmPassword: null
+    })
+}
+
 
 </script>
 <template>
@@ -232,6 +250,7 @@ const handleSubmit = async () => {
             <button @click="handleSubmit" class="btn btn-primary" :disabled="isFormValid">
                 {{ isSubmitting ? '處理中...' : '送出' }}
             </button>
+            <button @click="handleReset" class="btn btn-warning">重置表單</button>
         </div>
 
         <div class="progress" style="height: 1px" role="progressbar" aria-label="Basic example" aria-valuenow="50"
