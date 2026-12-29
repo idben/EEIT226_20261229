@@ -2,6 +2,7 @@ import { createRouter, createWebHistory } from 'vue-router'
 import HomeView from '../views/HomeView.vue'
 import NewsView from '@/views/NewsView.vue'
 import ArticleView from '@/views/ArticleView.vue'
+import NotFoundView from '@/views/NotFoundView.vue'
 
 
 const router = createRouter({
@@ -35,6 +36,11 @@ const router = createRouter({
       name: 'article',
       component: ArticleView,
     },
+    {
+      path: '/:pathMatch(.*)*',
+      name: 'notfound',
+      component: NotFoundView,
+    },    
   ],
 })
 
