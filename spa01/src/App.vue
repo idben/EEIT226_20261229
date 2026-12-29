@@ -13,6 +13,7 @@ import HelloWorld from './components/HelloWorld.vue'
       <nav>
         <RouterLink to="/">首頁</RouterLink>
         <RouterLink to="/about">關於</RouterLink>
+        <RouterLink to="/news">最新消息</RouterLink>
       </nav>
     </div>
   </header>
