@@ -21,7 +21,7 @@ const handleSave = () => {
     alert('已儲存')
 }
 
-// 導航守衛
+// (元件內)導航守衛
 onBeforeRouteLeave(() => {
     if(!isSaved.value){
         const answer = confirm('有未儲存的變更，確定離開？')
