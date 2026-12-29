@@ -5,6 +5,7 @@ import ArticleView from '@/views/ArticleView.vue'
 import NotFoundView from '@/views/NotFoundView.vue'
 import EditView from '@/views/EditView.vue'
 import NavTestView from '@/views/NavTestView.vue'
+import ExamView from '@/views/ExamView.vue'
 
 
 const router = createRouter({
@@ -37,6 +38,11 @@ const router = createRouter({
       path: '/article/:id',
       name: 'article',
       component: ArticleView,
+    },
+    {
+      path: '/exam/:sub/:ch',
+      name: 'exam',
+      component: ExamView,
     },
     {
       path: '/edit',
