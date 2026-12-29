@@ -6,6 +6,10 @@ import NotFoundView from '@/views/NotFoundView.vue'
 import EditView from '@/views/EditView.vue'
 import NavTestView from '@/views/NavTestView.vue'
 import ExamView from '@/views/ExamView.vue'
+import UserView from '@/views/UserView.vue'
+import UserProfileView from '@/views/UserProfileView.vue'
+import UserPostsView from '@/views/UserPostsView.vue'
+import UserSettingsView from '@/views/UserSettingsView.vue'
 
 
 const router = createRouter({
@@ -53,6 +57,24 @@ const router = createRouter({
       path: '/nav-test',
       name: 'navtest',
       component: NavTestView,
+    },
+    {
+      path: '/user',
+      component: UserView,
+      children: [
+        {
+          path: '',
+          component: UserProfileView
+        },
+        {
+          path: 'posts',
+          component: UserPostsView
+        },
+        {
+          path: 'settings',
+          component: UserSettingsView
+        }
+      ]
     },
     {
       path: '/:pathMatch(.*)*',
