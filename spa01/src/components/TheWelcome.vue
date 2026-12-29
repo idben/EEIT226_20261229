@@ -10,6 +10,7 @@ const openReadmeInEditor = () => fetch('/__open-in-editor?file=README.md')
 </script>
 
 <template>
+  <h1>這是首頁</h1>
   <WelcomeItem>
     <template #icon>
       <DocumentationIcon />
