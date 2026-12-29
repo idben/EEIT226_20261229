@@ -4,6 +4,7 @@ import NewsView from '@/views/NewsView.vue'
 import ArticleView from '@/views/ArticleView.vue'
 import NotFoundView from '@/views/NotFoundView.vue'
 import EditView from '@/views/EditView.vue'
+import NavTestView from '@/views/NavTestView.vue'
 
 
 const router = createRouter({
@@ -41,6 +42,11 @@ const router = createRouter({
       path: '/edit',
       name: 'edit',
       component: EditView,
+    },
+    {
+      path: '/nav-test',
+      name: 'navtest',
+      component: NavTestView,
     },
     {
       path: '/:pathMatch(.*)*',
