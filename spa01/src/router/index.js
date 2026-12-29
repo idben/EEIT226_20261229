@@ -10,6 +10,7 @@ import UserView from '@/views/UserView.vue'
 import UserProfileView from '@/views/UserProfileView.vue'
 import UserPostsView from '@/views/UserPostsView.vue'
 import UserSettingsView from '@/views/UserSettingsView.vue'
+import AdminView from '@/views/AdminView.vue'
 
 
 const router = createRouter({
@@ -75,6 +76,24 @@ const router = createRouter({
           component: UserSettingsView
         }
       ]
+    },
+    {
+      path: '/admin',
+      component: AdminView,
+      beforeEnter: () => {
+        const isAdmin = localStorage.getItem('isAdmin')
+        console.log(isAdmin, typeof isAdmin);
+        if(!isAdmin){
+          alert('沒有權限!!')
+          // return false // 停在當前面
+          // 轉跳到指定頁
+          // return '/about'
+          return {name: 'edit'}
+        }
+        // localStorage.setItem(key, value)
+        // localStorage.clear()
+        // localStorage.removeItem(key)
+      }
     },
     {
       path: '/:pathMatch(.*)*',
