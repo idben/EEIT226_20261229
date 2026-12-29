@@ -104,7 +104,7 @@ const isFormValid = computed(() => {
         form.email &&
         form.password &&
         form.confirmPassword &&
-        form.agree &&
+        !form.agree &&
         !errors.name &&
         !errors.email &&
         !errors.password &&
@@ -215,7 +215,7 @@ const handleSubmit = async () => {
                 <input v-model="form.agree" type="checkbox" class="form-check-input mt-0">
             </div>
             <span class="input-group-text flex-fill">我同意以上條款</span>
-            <button @click="handleSubmit" class="btn btn-primary">
+            <button @click="handleSubmit" class="btn btn-primary" :disabled="isFormValid">
                 {{ isSubmitting ? '處理中...' : '送出' }}
             </button>
         </div>
