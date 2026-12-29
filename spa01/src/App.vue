@@ -14,6 +14,8 @@ import HelloWorld from './components/HelloWorld.vue'
         <RouterLink to="/">首頁</RouterLink>
         <RouterLink to="/about">關於</RouterLink>
         <RouterLink to="/news">最新消息</RouterLink>
+        <RouterLink to="/contact">聯絡我們</RouterLink>
+        <RouterLink to="/article/1">文章</RouterLink>
       </nav>
     </div>
   </header>
